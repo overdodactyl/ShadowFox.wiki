@@ -28,6 +28,6 @@ gulp.task('userContent_all', function() {
 
 (1) CSS [best practice](https://stackoverflow.com/questions/10036977/best-way-to-include-css-why-use-import/10037064#10037064)
 
-(2) Many Linux users reported a Firefox error that prevented the proper `css` files in this repository from being loaded when using import statements.  
+(2) Many Linux users reported a Firefox error that prevented some `.css` files in this repository from being loaded when using import statements.  
 
    * [Bugzilla link](https://bugzilla.mozilla.org/show_bug.cgi?id=1416184)
