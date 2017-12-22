@@ -1,3 +1,1 @@
-* [Customizing what tweaks go into your userChrome and userContent files](https://github.com/overdodactyl/ShadowFox/wiki/Customizing-what-tweaks-are-included-in-your-userChrome-and--userContent-files)
-
 * [ShadowFox is incompatible with the preferences page of one of on my addons](https://github.com/overdodactyl/ShadowFox/wiki/ShadowFox-is-incompatible-with-the-preferences-page-of-one-of-on-my-addons)
