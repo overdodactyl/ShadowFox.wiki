@@ -1,15 +1,15 @@
-[What should I know before I get started?](https://github.com/overdodactyl/ShadowFox/wiki/Home/#what-should-i-know-before-i-get-started)
-* [What are userChrome.css and userContent.css?](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#what-are-userchromecss-and-usercontentcss)
-* [Where do I place userChrome.css and userContent.css?](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#where-do-i-place-userchromecss-and-usercontentcss)
-  * [How do I find my Firefox profile folder?](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#how-do-i-find-my-firefox-profile-folder)
+[What should I know before I get started?](https://github.com/overdodactyl/ShadowFox/wiki#what-are-userchromecss-and-usercontentcss)
+* [What are userChrome.css and userContent.css?](https://github.com/overdodactyl/ShadowFox/wiki#what-are-userchromecss-and-usercontentcss)
+* [Where do I place userChrome.css and userContent.css?](https://github.com/overdodactyl/ShadowFox/wiki#where-do-i-place-userchromecss-and-usercontentcss)
+  * [How do I find my Firefox profile folder?](https://github.com/overdodactyl/ShadowFox/wiki#how-do-i-find-my-firefox-profile-folder)
 
-[How do I install and/or modify ShadowFox?](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#how-do-i-install-shadowfox)
-  * [I just want to use ShadowFox as-is.  No customization, no command line programs.](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#i-just-want-to-use-shadowfox-as-is--no-customization-no-command-line-programs)
-  * [I want to be able to customize ShadowFox: I do not want to use everything in this repository, or I want to make significant modifications to certain files.](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#i-want-to-be-able-to-customize-shadowfox-i-do-not-want-to-use-everything-in-this-repository-or-i-want-to-make-significant-modifications-to-certain-files)
-    * [Cloning the Repository](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#cloning-the-repository)
-    * [Modifying ShadowFox Files](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#modifying-shadowfox-files)
-    * [`userChrome_imports.css` and `userContent_imports.css`](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#userchrome_importscss-and-usercontent_importscss)
-    * [Using gulp](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#using-gulp)
+[How do I install and/or modify ShadowFox?](https://github.com/overdodactyl/ShadowFox/wiki#how-do-i-install-shadowfox)
+  * [I just want to use ShadowFox as-is.  No customization, no command line programs.](https://github.com/overdodactyl/ShadowFox/wiki#i-just-want-to-use-shadowfox-as-is--no-customization-no-command-line-programs)
+  * [I want to be able to customize ShadowFox: I do not want to use everything in this repository, or I want to make significant modifications to certain files.](https://github.com/overdodactyl/ShadowFox/wiki#i-want-to-be-able-to-customize-shadowfox-i-do-not-want-to-use-everything-in-this-repository-or-i-want-to-make-significant-modifications-to-certain-files)
+    * [Cloning the Repository](https://github.com/overdodactyl/ShadowFox/wiki#cloning-the-repository)
+    * [Modifying ShadowFox Files](https://github.com/overdodactyl/ShadowFox/wiki#modifying-shadowfox-files)
+    * [`userChrome_imports.css` and `userContent_imports.css`](https://github.com/overdodactyl/ShadowFox/wiki#userchrome_importscss-and-usercontent_importscss)
+    * [Using gulp](https://github.com/overdodactyl/ShadowFox/wiki#using-gulp)
 
 
 
