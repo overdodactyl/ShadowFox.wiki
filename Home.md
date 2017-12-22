@@ -1,4 +1,4 @@
-[What should I know before I get started?](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#what-should-i-know-before-i-get-started)
+[What should I know before I get started?](https://github.com/overdodactyl/ShadowFox/wiki/Home/#what-should-i-know-before-i-get-started)
 * [What are userChrome.css and userContent.css?](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#what-are-userchromecss-and-usercontentcss)
 * [Where do I place userChrome.css and userContent.css?](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#where-do-i-place-userchromecss-and-usercontentcss)
   * [How do I find my Firefox profile folder?](https://github.com/overdodactyl/ShadowFox/wiki/Home/_edit#how-do-i-find-my-firefox-profile-folder)
