@@ -8,6 +8,7 @@
   * [Put refresh button "inside" address bar](#put-refresh-button-inside-address-bar)
 * [Tabs Bar](#tabs-bar)
   * [Mac - remove window buttons (Close, Minimize, Fullscreen)](#mac---remove-window-buttons-close-minimize-fullscreen)
+  * [Dark favicons](#dark-favicons)
 * [Bookmarks Bar](#bookmarks-bar)
   * [Auto-hide bookmarks bar (show only on nav-bar hover)](#auto-hide-bookmarks-bar-show-only-on-nav-bar-hover)
   * [Hide bookmark labels (text) for bookmarks in bookmarks toolbar](#hide-bookmark-labels-text-for-bookmarks-in-bookmarks-toolbar)
@@ -86,6 +87,20 @@ This tweak requires that you first put the refresh button directly to the right 
 /* Remove window buttons (Close, Minimize, Fullscreen) */
 #titlebar {display: none !important;}
 #TabsToolbar .titlebar-placeholder {display: none !important; }
+```
+
+### Dark mode favicons
+
+```css
+/*
+ * Makes the favicon near-grayscale to match dark mode but remain distinguishable
+ *
+ * Contributor(s): Madis0, Timvde, capta
+ */
+
+tab .tab-icon, .tab-icon-image {
+  filter: invert(1) saturate(2) brightness(.35) hue-rotate(180deg) grayscale(.85) ; /* Tweak these values and their order, as you prefer */
+}
 ```
 
 ## Bookmarks Bar
