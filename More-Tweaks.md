@@ -98,9 +98,11 @@ This tweak requires that you first put the refresh button directly to the right 
  * Contributor(s): Madis0, Timvde, capta
  */
 
-tab .tab-icon, .tab-icon-image {
-  filter: invert(1) saturate(2) brightness(.35) hue-rotate(180deg) grayscale(.85) ; /* Tweak these values and their order, as you prefer */
+tab .tab-icon, .tab-icon-image { 
+  /* Tweak these values and their order, as you prefer */
+  filter: invert(1) saturate(2) brightness(.35) hue-rotate(180deg) grayscale(.95) saturate(2) brightness(1.5);
 }
+
 ```
 
 ## Bookmarks Bar
