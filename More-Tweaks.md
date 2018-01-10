@@ -89,7 +89,7 @@ This tweak requires that you first put the refresh button directly to the right 
 #TabsToolbar .titlebar-placeholder {display: none !important; }
 ```
 
-### Dark mode favicons
+### Dark favicons
 
 ```css
 /*
