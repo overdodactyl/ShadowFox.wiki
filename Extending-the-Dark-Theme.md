@@ -37,3 +37,7 @@ For times when an extension just can't do a good enough job
 - Wikipedia
   - [Available on usersstlyes.org](https://userstyles.org/styles/105844/)
   - [Hosted on GitHub](https://github.com/StylishThemes/Wikipedia-Dark)
+
+- ProtonMail
+  - [Hosted on GitHub](https://github.com/amdelamar/pm-theme)
+
