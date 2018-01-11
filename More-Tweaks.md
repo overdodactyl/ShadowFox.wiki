@@ -79,6 +79,13 @@ This tweak requires that you first put the refresh button directly to the right 
 }
 ```
 
+### Remove reload button on new tab page
+```css
+/* Hide reload button */
+#main-window[title^="New Tab"] #stop-reload-button { display: none !important; }
+#main-window[title^="Nightly"] #stop-reload-button { display: none !important; }
+```
+
 ## Tabs Bar
 
 ### Mac - remove window buttons (Close, Minimize, Fullscreen)
