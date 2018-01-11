@@ -3,11 +3,11 @@ Listed below are some ways to extend ShadowFox's goal of creating a universal da
 ## System-wide
 - [f.lux](https://justgetflux.com/)
     - Mac, Windows, Linux
-- [LightBulb](https://github.com/Tyrrrz/LightBulb) (thanks @CaptaPraelium for the recommendation #27)
+- [LightBulb](https://github.com/Tyrrrz/LightBulb)
     - Windows only
 
 ## Firefox Extensions
-- [Dark Background and Light Text](https://addons.mozilla.org/en-US/firefox/addon/dark-background-light-text/) (again, thanks @CaptaPraelium for the suggestion)
+- [Dark Background and Light Text](https://addons.mozilla.org/en-US/firefox/addon/dark-background-light-text/)
     - Let's you customize the background, text, link colors etc. to match the theme used in this repo
 
 - [Stylus](https://addons.mozilla.org/en-US/firefox/addon/styl-us/)
