@@ -23,19 +23,19 @@ For times when an extension just can't do a good enough job
 
 - mozilla.org (includes: developer.mozilla.org, wiki.mozilla.org, support.mozilla.org, bugzilla.mozilla.org)
 
-  - [Available on usersstlyes.org](https://userstyles.org/styles/154002/mozilla-dark-bugzilla-sumo-wiki-developer)
+  - [Available on userstlyes.org](https://userstyles.org/styles/154002/mozilla-dark-bugzilla-sumo-wiki-developer)
   - [Hosted on GitHub](https://github.com/overdodactyl/Mozilla-Dark/)
 
 - GitHub
-  - [Available on usersstlyes.org](https://userstyles.org/styles/37035/github-dark)
+  - [Available on userstlyes.org](https://userstyles.org/styles/37035/github-dark)
   - [Hosted on GitHub](https://github.com/StylishThemes/GitHub-Dark)
 
 - StackOverFlow
-  - [Available on usersstlyes.org](https://userstyles.org/styles/35345/stackoverflow-dark)
+  - [Available on userstlyes.org](https://userstyles.org/styles/35345/stackoverflow-dark)
   - [Hosted on GitHub](https://github.com/StylishThemes/StackOverflow-Dark)
 
 - Wikipedia
-  - [Available on usersstlyes.org](https://userstyles.org/styles/105844/)
+  - [Available on userstlyes.org](https://userstyles.org/styles/105844/)
   - [Hosted on GitHub](https://github.com/StylishThemes/Wikipedia-Dark)
 
 - ProtonMail
