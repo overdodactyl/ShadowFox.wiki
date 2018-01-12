@@ -18,8 +18,8 @@ Listed below are some ways to extend ShadowFox's goal of creating a universal da
 For times when an extension just can't do a good enough job
 
 - Stylus
-  - [Available on usersstlyes.org](https://userstyles.org/styles/37035/github-dark)
-  - [Hosted on GitHub](https://github.com/StylishThemes/GitHub-Dark)
+  - [Available on usersstlyes.org](https://userstyles.org/styles/153739/stylus-dark-shadowfox)
+  - [Hosted on GitHub](https://github.com/overdodactyl/Stylus-Dark)
 
 - mozilla.org (includes: developer.mozilla.org, wiki.mozilla.org, support.mozilla.org, bugzilla.mozilla.org)
 
