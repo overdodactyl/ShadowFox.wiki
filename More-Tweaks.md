@@ -12,6 +12,7 @@
     * [Mac - remove window buttons (Close, Minimize, Fullscreen)](#mac---remove-window-buttons-close-minimize-fullscreen)
     * [Dark favicons](#dark-favicons)
     * [Turn favicons into close buttons on hover](#turn-favicons-into-close-buttons-on-hover)
+    * [Favicons on right](#favicons-on-right)
   * [Bookmarks Bar](#bookmarks-bar)
     * [Auto-hide bookmarks bar (show only on nav-bar hover)](#auto-hide-bookmarks-bar-show-only-on-nav-bar-hover)
     * [Hide bookmark labels (text) for bookmarks in bookmarks toolbar](#hide-bookmark-labels-text-for-bookmarks-in-bookmarks-toolbar)
@@ -156,6 +157,18 @@ tab .tab-icon, .tab-icon-image {
   margin-right: 2px !important;
 }
 ```
+
+### Favicons on right
+
+```css
+/* Favicon on Right */
+.tab-icon-image {
+  -moz-box-ordinal-group: 2 !important;
+  margin-left: 3px !important;
+  margin-right: 1px !important;
+}
+```
+
 ## Bookmarks Bar
 
 ### Auto-hide bookmarks bar (show only on nav-bar hover)
