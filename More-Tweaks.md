@@ -8,6 +8,7 @@
     * [Remove containers name and symbol](#remove-containers-name-and-symbol)
     * [Put refresh button "inside" address bar](#put-refresh-button-inside-address-bar)
     * [Remove reload button on new tab page](#remove-reload-button-on-new-tab-page)
+    * [Remove separator before hamburger menu](#remove-separator-before-hamburger-menu)
   * [Tabs Bar](#tabs-bar)
     * [Mac - remove window buttons (Close, Minimize, Fullscreen)](#mac---remove-window-buttons-close-minimize-fullscreen)
     * [Dark favicons](#dark-favicons)
@@ -106,6 +107,15 @@ This tweak requires that you first put the refresh button directly to the right 
 #main-window[title^="New Tab"] #stop-reload-button { display: none !important; }
 #main-window[title^="Nightly"] #stop-reload-button { display: none !important; }
 ```
+### Remove separator before hamburger menu
+
+```css
+/* Remove separator before hamburger menu */
+#PanelUI-button {
+    border-inline-start: 0px !important;
+}
+```
+
 
 ## Tabs Bar
 
