@@ -9,6 +9,7 @@
     * [Put refresh button "inside" address bar](#put-refresh-button-inside-address-bar)
     * [Remove reload button on new tab page](#remove-reload-button-on-new-tab-page)
     * [Remove separator before hamburger menu](#remove-separator-before-hamburger-menu)
+    * [Invert color of Neat URL webextension icon](#invert-color-of-neat-url-webextension-icon)
   * [Tabs Bar](#tabs-bar)
     * [Mac - remove window buttons (Close, Minimize, Fullscreen)](#mac---remove-window-buttons-close-minimize-fullscreen)
     * [Dark favicons](#dark-favicons)
@@ -116,6 +117,12 @@ This tweak requires that you first put the refresh button directly to the right 
 }
 ```
 
+### Invert color of Neat URL webextension icon
+
+```css
+/* Invert color of Neat URL icon */
+toolbarbutton#neaturl_hugsmile_eu-browser-action {filter:invert(95%) !important;}
+```
 
 ## Tabs Bar
 
