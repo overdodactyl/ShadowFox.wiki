@@ -150,7 +150,7 @@ Please refer to the [Where do I place userChrome.css and userContent.css?](https
 
 ### Directory and file names
 
-The name of the `chrome` folder as well as `userChrome.css` and `userContent.css` are need to be exact - both spelling and capitalization.  
+The name of the `chrome` folder as well as `userChrome.css` and `userContent.css` need to be exact - both spelling and capitalization.  
 
 ### Empty files
 
