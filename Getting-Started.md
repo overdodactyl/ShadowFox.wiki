@@ -126,4 +126,29 @@ gulp.task('userContent_all', function() {
     .pipe(concatCss('userContent.css'))
     .pipe(gulp.dest('.'));
 });
-```   
+```
+
+### Restart your broswer
+
+After any modifications to your `chrome` folder are made, make sure to restart Firefox for any changes to go into effect.
+
+## Troubleshooting
+
+If you have gone through the steps outlined above, upon restarting your browser, you should see modifications made by ShadowFox go into effect.  Listed below are some of the most common problems I have seen people run into; please make sure none of these are happening in your case before opening a new issue.  
+
+### Location of `chrome` directory
+
+Please refer to the [Where do I place userChrome.css and userContent.css?](https://github.com/overdodactyl/ShadowFox/wiki#where-do-i-place-userchromecss-and-usercontentcss) section.  If accessing your profile from `about:profiles`, make sure you choose the `root directory` option, not the  `local directory` one.
+
+### Directory and file names
+
+The name of the `chrome` folder as well as `userChrome.css` and `userContent.css` are need to be exact - both spelling and capitalization.  
+
+### Empty files
+
+Open up `userChrome.css` and `userContent.css` and make sure they have content in them.  Multiple users have reported downloading issues that have caused the two files to be empty.
+
+
+### File types
+
+If you are copying and pasting the contents of `userChrome/Content.css`, make sure you are using the right file type.  On multiple occassions, I have seen users have a file end in `.css`, but the actual file type was a text document.  
