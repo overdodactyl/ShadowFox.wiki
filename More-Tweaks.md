@@ -6,6 +6,7 @@
     * [Remove forward and back buttons](#remove-forward-and-back-buttons)
     * [Remove owner name for SSL certs](#remove-owner-name-for-ssl-certs)
     * [Remove containers name and symbol](#remove-containers-name-and-symbol)
+    * [Remove Page Actions Menu (3 dots)](#remove-page-actions-menu-3-dots)
     * [Put refresh button "inside" address bar](#put-refresh-button-inside-address-bar)
     * [Remove reload button on new tab page](#remove-reload-button-on-new-tab-page)
     * [Remove separator before hamburger menu](#remove-separator-before-hamburger-menu)
@@ -81,6 +82,13 @@
 #userContext-label, #userContext-indicator { display: none !important;}
 ```
 
+### Remove page actions menu (3 dots)
+```css
+/* Remove Page Actions Menu */
+#pageActionButton {
+  display: none !important;
+}
+```
 
 ### Put refresh button "inside" address bar
 This tweak requires that you first put the refresh button directly to the right of the address bar.
