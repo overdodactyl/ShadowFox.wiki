@@ -5,6 +5,10 @@ Listed below are some ways to extend ShadowFox's goal of creating a universal da
     - Mac, Windows, Linux
 - [LightBulb](https://github.com/Tyrrrz/LightBulb)
     - Windows only
+- [Redshift](http://jonls.dk/redshift/)
+    - Linux, Windows
+- [GNOME Night Light](https://www.gnome.org/news/2017/03/gnome-3-24-released/attachment/night-light/)
+    - Linux, built in GNOME 3 and Budgie
 
 ## Firefox Extensions
 - [Dark Background and Light Text](https://addons.mozilla.org/en-US/firefox/addon/dark-background-light-text/)
