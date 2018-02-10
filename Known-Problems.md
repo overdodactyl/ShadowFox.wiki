@@ -46,3 +46,5 @@
 **Workarounds**:
 
 - Use FF 59+ (available through the Beta and Nightly channels - 59 reaches stable on March 13, 2018)
+
+- Use the windows specific userChrome file found [here](https://github.com/overdodactyl/ShadowFox/blob/master/alternative_user_files/userChrome_windows.css)
