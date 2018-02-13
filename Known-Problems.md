@@ -16,13 +16,14 @@
 
 **Effected webextensions:** uBlock Origin and uMatrix
 
-**Bugzilla**: [Bug 1431962](https://bugzilla.mozilla.org/show_bug.cgi?id=1431962) (RESOLVED WONTFIX)
+**Bugzilla**: ~~[Bug 1431962](https://bugzilla.mozilla.org/show_bug.cgi?id=1431962) (RESOLVED WONTFIX)~~ FIXED somewhere in [this](https://hg.mozilla.org/mozilla-central/pushloghtml?fromchange=5201997e7e01&tochange=946b943acc04) (RESOLVED FIXED for Firefox 60)
 
 **ShadowFox Issue:** [#58](https://github.com/overdodactyl/ShadowFox/issues/58)
 
 **Workarounds:**  
 - Manually altering the webextensions source code
 - Setting `extensions.webextensions.remote` to `false`
+- Use Firefox 60
 
 ### Import statements not working
 
