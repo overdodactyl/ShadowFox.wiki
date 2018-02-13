@@ -22,24 +22,24 @@ Listed below are some ways to extend ShadowFox's goal of creating a universal da
 For times when an extension just can't do a good enough job
 
 - Stylus
-  - [Available on usersstlyes.org](https://userstyles.org/styles/153739/stylus-dark-shadowfox)
+  - [Available on userstyles.org](https://userstyles.org/styles/153739/stylus-dark-shadowfox)
   - [Hosted on GitHub](https://github.com/overdodactyl/Stylus-Dark)
 
 - mozilla.org (includes: developer.mozilla.org, wiki.mozilla.org, support.mozilla.org, bugzilla.mozilla.org)
 
-  - [Available on userstlyes.org](https://userstyles.org/styles/154002/mozilla-dark-bugzilla-sumo-wiki-developer)
+  - [Available on userstyles.org](https://userstyles.org/styles/154002/mozilla-dark-bugzilla-sumo-wiki-developer)
   - [Hosted on GitHub](https://github.com/overdodactyl/Mozilla-Dark/)
 
 - GitHub
-  - [Available on userstlyes.org](https://userstyles.org/styles/37035/github-dark)
+  - [Available on userstyles.org](https://userstyles.org/styles/37035/github-dark)
   - [Hosted on GitHub](https://github.com/StylishThemes/GitHub-Dark)
 
 - StackOverFlow
-  - [Available on userstlyes.org](https://userstyles.org/styles/35345/stackoverflow-dark)
+  - [Available on userstyles.org](https://userstyles.org/styles/35345/stackoverflow-dark)
   - [Hosted on GitHub](https://github.com/StylishThemes/StackOverflow-Dark)
 
 - Wikipedia
-  - [Available on userstlyes.org](https://userstyles.org/styles/105844/)
+  - [Available on userstyles.org](https://userstyles.org/styles/105844/)
   - [Hosted on GitHub](https://github.com/StylishThemes/Wikipedia-Dark)
 
 - ProtonMail
