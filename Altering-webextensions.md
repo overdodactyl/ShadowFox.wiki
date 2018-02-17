@@ -11,6 +11,7 @@ Please refer to the table below to see which extensions have already been styled
 | HTTPSEverywhere  | X     |     |     |
 | Multi-Account Containers   | X     |     |     |
 | Multiple Tabs Handler   | X     |     |     |
+| Neat URL   | X     |     |     |
 | NoScript   | X     |     |     |
 | Pocket   | X     |     |     |
 | Request Control   | X     |     |     |
@@ -22,6 +23,7 @@ Please refer to the table below to see which extensions have already been styled
 | uBlock Origin   | X     |     |     |
 | uBO-Scope   | X     |     |     |
 | uMatrix   | X     |     |     |
+| Vim Vixen   | X     |     |     |
 | Violentmonkey   |      |  X   |     | |
 
 ## `userContent.css` file
