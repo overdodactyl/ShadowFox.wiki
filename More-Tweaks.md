@@ -212,6 +212,18 @@ tab .tab-icon, .tab-icon-image {
 }
 ```
 
+### Show close button on hover
+```css
+.tabbrowser-tab:not([pinned]):not(:hover) .tab-close-button {
+  visibility: collapse !important;
+}
+
+.tabbrowser-tab:not([pinned]):hover .tab-close-button {
+  visibility: visible !important;
+  display: block !important;
+}
+```
+
 ## Bookmarks Bar
 
 ### Auto-hide bookmarks bar (show only on nav-bar hover)
