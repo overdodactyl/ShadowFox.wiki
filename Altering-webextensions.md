@@ -55,11 +55,11 @@ Some webextensions have the ability to add custom css into their settings page. 
  GitHub doesn't serve their files in the proper format to be directly imported, so you have to use RawGit instead.  Listed below are some example `@import` statements.
 
  ```css
- @import url("https://rawgit.com/overdodactyl/ShadowFox/master/webextensions/violentmonkey.css");
+ @import url("https://rawgit.com/overdodactyl/ShadowFox/master/css/webextensions/violentmonkey.css");
 
- @import url("https://rawgit.com/overdodactyl/ShadowFox/master/webextensions/treestyletabs.css");
+ @import url("https://rawgit.com/overdodactyl/ShadowFox/master/css/webextensions/treestyletabs.css");
 
- @import url("https://rawgit.com/overdodactyl/ShadowFox/master/webextensions/brief.css");
+ @import url("https://rawgit.com/overdodactyl/ShadowFox/master/css/webextensions/brief.css");
 ```
 
 ## userstyles.org
