@@ -1,6 +1,8 @@
 # Table of Contents
 [[Getting Started]]
 
+[[Scripts]]
+
 [[Altering webextensions]]
 
 [[Known Problems]]
