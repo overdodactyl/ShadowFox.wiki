@@ -1,46 +1,51 @@
 Webextensions are the largest obstacle when it comes to creating a universal dark theme because (1) there are hundreds, if not thousands, of webextensions that are commonly used, (2) they utilize their own custom styling for popups, and (3) they may use only some, or none, of Firefox's default styling in `about:addons`, leading to unreadable text or ugly designs.  Nevertheless, it is the goal of ShadowFox to style commonly used addons and fix any compatibility issues that arise.
 
-Please refer to the table below to see which extensions have already been styled and the method utilized.
+Please refer to the list below to see which extensions have already been styled.
 
-| webextension | `userContent.css` file | code to add to webextension settings | userstyles.org |
-| :---         |     :---:      |     :---:      |     :---:      |
-| Brief   | X     | X    |     |
-| Cookie AutoDelete   | X     |     |     |
-| Dark Mode   | X     |     |     |
-| Decentraleyes   | X     |     |     |
-| HTTPSEverywhere  | X     |     |     |
-| Multi-Account Containers   | X     |     |     |
-| Multiple Tabs Handler   | X     |     |     |
-| Neat URL   | X     |     |     |
-| NoScript   | X     |     |     |
-| Pocket   | X     |     |     |
-| Request Control   | X     |     |     |
-| Skip Redirect   | X     |     |     |
-| Smart HTTPS   | X     |     |     |
-| Stylus   |      |     |[userstyles.org](https://userstyles.org/styles/153739/stylus-dark-shadowfox), [GitHub Repo](https://github.com/overdodactyl/Stylus-Dark)     |
-| Tab Suspender   | X     |     |     |
-| Tree Style Tab   | X     | X    |     |
-| uBlock Origin   | X     |     |     |
-| uBO-Scope   | X     |     |     |
-| uMatrix   | X     |     |     |
-| Vim Vixen   | X     |     |     |
-| Violentmonkey   |      |  X   |     | |
 
-## `userContent.css` file
+* Brief
+* Cookie AutoDelete
+* Dark Mode
+* Decentraleyes
+* HTTPS Everywhere
+* Multi-Account Containers
+* Multiple Tabs Handler
+* Near URL
+* NoScript
+* Pocket
+* Request Control
+* Skip Redirect
+* Smart HTTPS
+* Smart Referer
+* Stylus*
+* Tab Suspender
+* Tree Style Tab
+* Tridactyl
+* uBlock Origin
+* uBO-Scope
+* uMatrix
+* Vim Vixen
+* Violentmonkey
 
-For the majority of webextensions, the only way to modify them is through `userContent.css`.  For each addon with an `X` in the  `userContent.css file` category in the table above, there exists a corresponding file in the directory [webextension-tweaks](https://github.com/overdodactyl/ShadowFox/tree/master/userContent-files/webextension-tweaks).
+Alterations to webextensions can be found either in `userContent.css` or in their corresponding file within the [webextension-tweaks](https://github.com/overdodactyl/ShadowFox/tree/master/userContent-files/webextension-tweaks) directory.
 
-Each file begins with a line similar to:
+Each change begins with a line similar to:
 
 ```css
-@-moz-document url-prefix("moz-extension://32b18bd1-4169-b649-b20a-ebafe1e7e549/") {
+@-moz-document url-prefix("moz-extension://ublock_origin_UUID/") {
 ```
 
-where the url contains the _Internal UUID_ of the extension.
+where `ublock_origin_UUID` is a placeholder for the internal UUID of your extension.
 
-**_IMPORTANT_**: The Internal UUID of an extension is different for every install, and you will therefore have to change it for the fix to go into affect.  
+**_IMPORTANT_**: The Internal UUID of an extension is different for every install, and you will therefore have to change it for the fix to go into affect.
 
 #### How do I change the Internal UUID for my extension?
+
+#### Option 1: Using the updater Scripts
+
+* See [here](https://github.com/overdodactyl/ShadowFox/wiki/Scripts#extensions-and-customization) for complete documentation.
+
+#### Option 2: Manually changing UUIDs
 
 * Go to `about:debugging#addons` and look for the corresponding addon of interest.  
 
@@ -48,23 +53,9 @@ where the url contains the _Internal UUID_ of the extension.
 
 * Replace the ID in the webextension `.css` file with this ID (or in `userContent.css`, depending on how you are using this repo).
 
-## code to add to webextension settings
-
-Some webextensions have the ability to add custom css into their settings page.  In such cases, you may wish to simply use `@import` statements rather than copying/pasting code.  The benefit to this is you won't have to manually update anything.  The downsides are (1) a connection to GitHub needs to be made, meaning you may get a "white flash" the first time you view an extension after restarting FF while the css is loaded.  Tweaks for these extensions can be found [here](https://github.com/overdodactyl/ShadowFox/tree/master/webextensions).  
-
- GitHub doesn't serve their files in the proper format to be directly imported, so you have to use RawGit instead.  Listed below are some example `@import` statements.
-
- ```css
- @import url("https://rawgit.com/overdodactyl/ShadowFox/master/css/webextensions/violentmonkey.css");
-
- @import url("https://rawgit.com/overdodactyl/ShadowFox/master/css/webextensions/treestyletabs.css");
-
- @import url("https://rawgit.com/overdodactyl/ShadowFox/master/css/webextensions/brief.css");
-```
-
 ## userstyles.org
 
-In the case of Stylus, you can simply use the corresponding style hosted on userstyles.org.  Visit the provided link and click on "Install with Stylish".
+In the case of Stylus, you can simply use the style hosted on userstyles.org ([link](https://userstyles.org/styles/153739/stylus-dark-shadowfox)).  Visit the provided link and click on "Install with Stylish".
 
 ## Unstyled extensions, compatibility issues, or problems with current styles
 
