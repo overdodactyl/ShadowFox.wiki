@@ -10,3 +10,5 @@
 [[Extending the Dark Theme]]
 
 [[More Tweaks]]
+
+[[Uninstallation]]
