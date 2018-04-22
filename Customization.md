@@ -1,4 +1,4 @@
-###Customization
+### Customization
 
 When you run the updater script for the first time, it will create a directory named `ShadowFox_customization` within the `chrome` folder.  There will be several files within this folder you can use to customize ShadowFox.
 
