@@ -36,7 +36,7 @@ When you first download the updater, you will have to make the file executable:
 
 * **Windows**
 
- * ToDo - Please fill in if you can
+  * Double click the file.
 
 * **Linux**
 
