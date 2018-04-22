@@ -1,9 +1,11 @@
 # Table of Contents
-[[Getting Started]]
+[[Background Information]]
 
-[[Scripts]]
+[[Installation]]
 
-[[Altering webextensions]]
+[[Customization]]
+
+[[Webextensions]]
 
 [[Known Problems]]
 
@@ -11,4 +13,4 @@
 
 [[More Tweaks]]
 
-[[Uninstallation]]
+[[Development]]

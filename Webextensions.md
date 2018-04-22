@@ -1,6 +1,6 @@
 Webextensions are the largest obstacle when it comes to creating a universal dark theme because (1) there are hundreds, if not thousands, of webextensions that are commonly used, (2) they utilize their own custom styling for popups, and (3) they may use only some, or none, of Firefox's default styling in `about:addons`, leading to unreadable text or ugly designs.  Nevertheless, it is the goal of ShadowFox to style commonly used addons and fix any compatibility issues that arise.
 
-Please refer to the list below to see which extensions have already been styled.
+Over 40 extension have been styled. Please see below for a partial list.  
 
 
 * Brief
@@ -27,31 +27,6 @@ Please refer to the list below to see which extensions have already been styled.
 * Vim Vixen
 * Violentmonkey
 
-Alterations to webextensions can be found either in `userContent.css` or in their corresponding file within the [webextension-tweaks](https://github.com/overdodactyl/ShadowFox/tree/master/userContent-files/webextension-tweaks) directory.
-
-Each change begins with a line similar to:
-
-```css
-@-moz-document url-prefix("moz-extension://ublock_origin_UUID/") {
-```
-
-where `ublock_origin_UUID` is a placeholder for the internal UUID of your extension.
-
-**_IMPORTANT_**: The Internal UUID of an extension is different for every install, and you will therefore have to change it for the fix to go into affect.
-
-#### How do I change the Internal UUID for my extension?
-
-#### Option 1: Using the updater Scripts
-
-* See [here](https://github.com/overdodactyl/ShadowFox/wiki/Scripts#extensions-and-customization) for complete documentation.
-
-#### Option 2: Manually changing UUIDs
-
-* Go to `about:debugging#addons` and look for the corresponding addon of interest.  
-
-* Copy the Internal UUID given
-
-* Replace the ID in the webextension `.css` file with this ID (or in `userContent.css`, depending on how you are using this repo).
 
 ## userstyles.org
 
