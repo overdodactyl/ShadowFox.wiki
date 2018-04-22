@@ -20,11 +20,11 @@ When you first download the updater, you will have to make the file executable:
 
 * **Windows**
 
- * ToDo - Please submit a PR if you can*
+ * ToDo - Please contribute here if you can
 
 * **Linux**
 
- * ToDo - Please submit a PR if you can*
+ * ToDo - Please contribute here if you can
 
 ### Running the updater script
 
