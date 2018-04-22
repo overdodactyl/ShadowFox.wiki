@@ -20,7 +20,9 @@ When you first download the updater, you will have to make the file executable:
 
 * **Windows**
 
- * ToDo - Please contribute here if you can
+ * Your browser might have marked the downloaded executable as having come from the internet.  Running it in that state might trigger a "Microsoft has protected your computer" warning.  You can either:
+  * click the "More info" link on that screen and then click the newly added "Run anyway" button, or
+  * right-click the file in Explorer, choose "Properties" from the context menu, check the "Unblock" checkbox on the tab "General" and click on "Apply" or "OK".
 
 * **Linux**
 
