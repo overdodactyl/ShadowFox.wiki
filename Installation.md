@@ -44,4 +44,4 @@ When you first download the updater, you will have to make the file executable:
 
 When you run the updater, you will be presented with your installation options (including what profile you want to install ShadowFox in and whether or not extensions should be styled).  If necessary, it will create a `chrome` directory, backup any existing `userChrome.css` or `userContent.css` files, download the current ones from the ShadowFox repo, and create the ShadowFox customization files.
 
-For more information on customization, see [here]().
+For more information on customization, see [here](https://github.com/overdodactyl/ShadowFox/wiki/Customization).
