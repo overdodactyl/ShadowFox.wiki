@@ -1,6 +1,8 @@
 ### Initial Set Up
 
-You can download the updater scripts from the [releases](https://github.com/SrKomodo/shadowfox-updater/releases) page of [shadowfox-updater](https://github.com/SrKomodo/shadowfox-updater).  Place the updater script in a convenient location for future use.  
+You can download the updater scripts from the [releases](https://github.com/SrKomodo/shadowfox-updater/releases) page of [shadowfox-updater](https://github.com/SrKomodo/shadowfox-updater).  Place the updater script in a convenient location for future use.
+
+On Arch Linux, you can install the package [shadowbox-updater](https://aur.archlinux.org/packages/shadowfox-updater/) from AUR. This will install a system-wide executable.
 
 **Making the file executable**
 
@@ -26,7 +28,9 @@ When you first download the updater, you will have to make the file executable:
 
 * **Linux**
 
- * ToDo - Please contribute here if you can
+  * Open Terminal and use the following command:
+
+   `chmod +x path_to_file`
 
 ### Running the updater script
 
@@ -40,7 +44,7 @@ When you first download the updater, you will have to make the file executable:
 
 * **Linux**
 
- * ToDo - Please fill in if you can
+  * In terminal run `./path_to_file`
 
 When you run the updater, you will be presented with your installation options (including what profile you want to install ShadowFox in and whether or not extensions should be styled).  If necessary, it will create a `chrome` directory, backup any existing `userChrome.css` or `userContent.css` files, download the current ones from the ShadowFox repo, and create the ShadowFox customization files.
 
