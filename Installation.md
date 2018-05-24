@@ -2,7 +2,7 @@
 
 You can download the updater scripts from the [releases](https://github.com/SrKomodo/shadowfox-updater/releases) page of [shadowfox-updater](https://github.com/SrKomodo/shadowfox-updater).  Place the updater script in a convenient location for future use.
 
-On Arch Linux, you can install the package [shadowbox-updater](https://aur.archlinux.org/packages/shadowfox-updater/) from AUR. This will install a system-wide executable.
+On Arch Linux, you can install the package [shadowfox-updater](https://aur.archlinux.org/packages/shadowfox-updater/) from AUR. This will install a system-wide executable.
 
 **Making the file executable**
 
