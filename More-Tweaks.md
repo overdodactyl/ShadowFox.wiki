@@ -1,12 +1,13 @@
 <!--ToC-->
 * [userChrome.css](#userchromecss)
   * [Navigation Bar](#navigation-bar)
+    * [Windows 7 Aero Theme - Transparent Navbar](#windows-7-aero-theme---transparent-navbar)
     * [Change color of nav-bar buttons](#change-color-of-nav-bar-buttons)
     * [Remove background color of sidebar button when active](#remove-background-color-of-sidebar-button-when-active)
     * [Remove forward and back buttons](#remove-forward-and-back-buttons)
     * [Remove owner name for SSL certs](#remove-owner-name-for-ssl-certs)
     * [Remove containers name and symbol](#remove-containers-name-and-symbol)
-    * [Remove Page Actions Menu (3 dots)](#remove-page-actions-menu-3-dots)
+    * [Remove page actions menu (3 dots)](#remove-page-actions-menu-3-dots)
     * [Put refresh button "inside" address bar](#put-refresh-button-inside-address-bar)
     * [Remove reload button on new tab page](#remove-reload-button-on-new-tab-page)
     * [Remove separator before hamburger menu](#remove-separator-before-hamburger-menu)
@@ -17,6 +18,7 @@
     * [Favicons on right](#favicons-on-right)
     * [Turn favicons into close buttons on hover](#turn-favicons-into-close-buttons-on-hover)
     * [Turn favicons into close buttons on hover on the right](#turn-favicons-into-close-buttons-on-hover-on-the-right)
+    * [Show close button on hover](#show-close-button-on-hover)
   * [Bookmarks Bar](#bookmarks-bar)
     * [Auto-hide bookmarks bar (show only on nav-bar hover)](#auto-hide-bookmarks-bar-show-only-on-nav-bar-hover)
     * [Hide bookmark labels (text) for bookmarks in bookmarks toolbar](#hide-bookmark-labels-text-for-bookmarks-in-bookmarks-toolbar)
@@ -43,6 +45,18 @@
 # **userChrome.css**
 
 ## Navigation Bar
+
+### Windows 7 Aero Theme - Transparent Navbar
+
+```css
+@-moz-document url-prefix(chrome://) {
+  @media screen and (-moz-os-version:windows-win7) {
+    window {
+      background-color: transparent !important;
+    }
+  }
+}
+```
 
 ### Change color of nav-bar buttons
 
