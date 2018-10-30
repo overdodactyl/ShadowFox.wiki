@@ -48,3 +48,10 @@ If you're unable to make the necessary changes, please do the following:
     * If it does, feel free to add a comment (with an unidentified problem, a fix, or a simple "I'd like to see this extension styled to")
 
     * If not, please open a new issue: **_one extension per issue_**.  In the issue, list the addon, a link to it's AMO page, and any relevant screenshots or info.  
+
+
+## Webextension blacklist
+
+If requested by a developer, dark themes will not be included in this repository for their extension.  Extension this applies to:
+
+* FoxAuth - [Issue #212](https://github.com/overdodactyl/ShadowFox/issues/212)
