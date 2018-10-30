@@ -52,6 +52,6 @@ If you're unable to make the necessary changes, please do the following:
 
 ## Webextension blacklist
 
-If requested by a developer, dark themes will not be included in this repository for their extension.  Extension this applies to:
+If requested by a developer, dark themes will not be included in this repository for their extension.  Extensions this applies to:
 
 * FoxAuth - [Issue #212](https://github.com/overdodactyl/ShadowFox/issues/212)
