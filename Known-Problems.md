@@ -34,7 +34,7 @@
 **Bugzilla:** [Bug 1416184](https://bugzilla.mozilla.org/show_bug.cgi?id=1416184) (P3, UNCONFIRMED), [1386404](https://bugzilla.mozilla.org/show_bug.cgi?id=1386404) (P2, NEW)
 
 **Workarounds**:
-- Use either the complete version of `userContent.css` or run a gulp task (see [Modifying ShadowFox Files](https://github.com/overdodactyl/ShadowFox/wiki/Getting-Started#modifying-shadowfox-files)).
+- Use either the complete version of `userContent.css` or run a gulp task (see [Modifying ShadowFox Files](https://github.com/overdodactyl/ShadowFox/wiki/Development#using-gulp)).
 
 ### Styling for specific OS's not going into effect
 
