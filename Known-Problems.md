@@ -12,9 +12,9 @@
 
 **Problem:**  Some elements in a webextension's popup may not be styled when `extensions.webextensions.remote` is set to `true`.
 
-**Effected OS:** Windows
+**Affected OS:** Windows
 
-**Effected webextensions:** uBlock Origin and uMatrix
+**Affected webextensions:** uBlock Origin and uMatrix
 
 **Bugzilla**: ~~[Bug 1431962](https://bugzilla.mozilla.org/show_bug.cgi?id=1431962) (RESOLVED WONTFIX)~~ FIXED somewhere in [this pushlog](https://hg.mozilla.org/mozilla-central/pushloghtml?fromchange=5201997e7e01&tochange=946b943acc04) (RESOLVED FIXED for Firefox 60)
 
@@ -29,7 +29,7 @@
 
 **Problem:** Styling doesn't go into affect when using `@import` statements in `userContent.css`.
 
-**Effected OS:** Linux
+**Affected OS:** Linux
 
 **Bugzilla:** [Bug 1416184](https://bugzilla.mozilla.org/show_bug.cgi?id=1416184) (P3, UNCONFIRMED), [1386404](https://bugzilla.mozilla.org/show_bug.cgi?id=1386404) (P2, NEW)
 
@@ -40,7 +40,7 @@
 
 **Problem:** some `@media` rules get ignored, meaning tweaks designed specifically for some operating systems don't go into effect
 
-**Effected OS:** Windows
+**Affected OS:** Windows
 
 **Bugzilla:** [Bug 1418963](https://bugzilla.mozilla.org/show_bug.cgi?id=1418963) (RESOLVED FIXED for Firefox 59)
 
