@@ -31,7 +31,7 @@
 
 **Affected OS:** Linux
 
-**Bugzilla:** [Bug 1416184](https://bugzilla.mozilla.org/show_bug.cgi?id=1416184) (P3, UNCONFIRMED), [1386404](https://bugzilla.mozilla.org/show_bug.cgi?id=1386404) (P2, NEW)
+**Bugzilla:** [Bug 1416184](https://bugzilla.mozilla.org/show_bug.cgi?id=1416184) (P3, UNCONFIRMED), [1386404](https://bugzilla.mozilla.org/show_bug.cgi?id=1386404) (P2, RESOLVED FIXED for Firefox 60)
 
 **Workarounds**:
 - Use either the complete version of `userContent.css` or run a gulp task (see [Modifying ShadowFox Files](https://github.com/overdodactyl/ShadowFox/wiki/Development#using-gulp)).
