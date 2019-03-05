@@ -7,7 +7,7 @@ In short, `userChrome.css` and `userContent.css` are style sheets that can alter
 
 Due to limitations in available API's, webextensions currently cannot alter the UI with the same freedom `userChrome.css` can.
 
-Similarly, webextensions are not granted access to some webpages, such as those hard coded into Firefox (e.g. `about:` pages) and the addon store. `userContent.css` therefore must be used to stlye these pages.
+Similarly, webextensions are not granted access to some webpages, such as those hard coded into Firefox (e.g. `about:` pages) and the addon store. `userContent.css` therefore must be used to style these pages.
 
 **Helpful Links**
 
