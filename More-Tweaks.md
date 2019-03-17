@@ -11,6 +11,7 @@
     * [Put refresh button "inside" address bar](#put-refresh-button-inside-address-bar)
     * [Remove reload button on new tab page](#remove-reload-button-on-new-tab-page)
     * [Remove separator before hamburger menu](#remove-separator-before-hamburger-menu)
+    * [Remove hamburger menu button](#remove-hamburger-menu-button)
     * [Invert color of Neat URL webextension icon](#invert-color-of-neat-url-webextension-icon)
   * [Tabs Bar](#tabs-bar)
     * [Mac - remove window buttons (Close, Minimize, Fullscreen)](#mac---remove-window-buttons-close-minimize-fullscreen)
