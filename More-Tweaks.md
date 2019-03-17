@@ -139,6 +139,12 @@ This tweak requires that you first put the refresh button directly to the right 
     border-inline-start: 0px !important;
 }
 ```
+### Remove hamburger menu button
+
+```css
+/* Remove hamburger menu button */
+#PanelUI-menu-button {display: none;}
+```
 
 ### Invert color of Neat URL webextension icon
 
