@@ -10,7 +10,7 @@ Over 40 extension have been styled. Please see below for a partial list.
 * HTTPS Everywhere
 * Multi-Account Containers
 * Multiple Tabs Handler
-* Near URL
+* Neat URL
 * NoScript
 * Pocket
 * Request Control
